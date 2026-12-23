@@ -35,6 +35,30 @@
    ]
   },
   {
+   "version": "2.1.3",
+   "title": "Back from your trip",
+   "date": "2026-12-23",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Coming home:** plug your portable copy into your PC and Seven Seas notices, also while it's open. What you watched on the road is brought in: progress, the Captain's log and the sound, subtitles and versions you picked. What you watched at home goes to the portable copy. The newest wins.",
+      "**Home tells you:** \"Back from your trip: 3 films' progress brought in.\"",
+      "**The portable copy is brought up to date by itself,** from your PC, without a download. Keep the drive plugged in until Home says it's done. If it's pulled out while copying, the copy stays as it was and Seven Seas tries again next time.",
+      "**The drive's films show right away,** the ones you added on the road too."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "Nothing of this happens while a video plays: it waits until you close it.",
+      "Only for portable copies that know this PC as one of yours.",
+      "A choice you set back to defaults on one side can come back from the other."
+     ]
+    }
+   ]
+  },
+  {
    "version": "2.1.2",
    "title": "Watching away",
    "date": "2026-12-23",
