@@ -1,11 +1,37 @@
 {
- "version": "2.1.1",
- "title": "Take Seven Seas with you",
+ "version": "2.1.2",
+ "title": "Watching away",
  "date": "2026-12-23",
- "size": 229523884,
- "sha256": "e57a437a043a35a7b65dbb776e7cde186dca2c3d73997bcdb7479664df3e90ad",
+ "size": 229532374,
+ "sha256": "9e7e54b910e62a21082119430efe51801d0ed7baa3f6a86179af767afd5248c6",
  "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/latest/download/Seven-Seas-win-x64.zip",
  "log": [
+  {
+   "version": "2.1.2",
+   "title": "Watching away",
+   "date": "2026-12-23",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**A portable copy knows when it's away.** On a computer that isn't yours it asks nothing: it opens straight to Who's watching, with every title from all your drives. Titles on drives you didn't bring are greyed out.",
+      "**It leaves the other PC as it was.** It doesn't look at that PC's drives or at a Seven Seas there, doesn't start with Windows, and keeps nothing on it. What it saves stays on your drive, stills too.",
+      "**It only does what watching needs.** No preview clips, no looking for intros, no new artwork. Only a film you added on the road gets its poster and details.",
+      "**Updates ask first.** Away you see the size, and nothing is downloaded until you press Update now.",
+      "**Is it your own computer after all?** Settings → About & maintenance → \"This is one of my computers…\". You can take it back there too.",
+      "**Slow, sleeping and locked drives:** films are read further ahead, a sleeping drive is waited for, and a drive that can't be written to still plays. Seven Seas then says that what you watch isn't kept."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "Already have a portable copy? Update it, or make it ready again from your Seven Seas at home.",
+      "Ships isn't there while you're away yet. That comes in a later update.",
+      "If you turn on the phone remote away, Windows may ask to allow it. That answer stays on that PC."
+     ]
+    }
+   ]
+  },
   {
    "version": "2.1.1",
    "title": "Take Seven Seas with you",
