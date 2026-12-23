@@ -1,11 +1,39 @@
 {
- "version": "2.1.2",
- "title": "Watching away",
+ "version": "2.1.4",
+ "title": "Only your own",
  "date": "2026-12-23",
- "size": 229532374,
- "sha256": "9e7e54b910e62a21082119430efe51801d0ed7baa3f6a86179af767afd5248c6",
+ "size": 229544700,
+ "sha256": "b56c89ce7905ba3c3d1fa6f183d0f61476185b095fc00406c209697d86118b19",
  "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/latest/download/Seven-Seas-win-x64.zip",
  "log": [
+  {
+   "version": "2.1.4",
+   "title": "Only your own",
+   "date": "2026-12-23",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Only your own copies are joined.** Your Seven Seas at home shares people and progress only with your own portable copies, the ones that know this PC as one of yours."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "**Your people and progress stay yours.** Seven Seas used to join them with any Seven Seas on a plugged-in drive, a friend's too.",
+      "**At a friend's:** plug your drive into a PC that has its own Seven Seas, and neither one's people, progress or lists reach the other. The same when a friend plugs their copy into your PC."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "Your friend's Seven Seas needs this update too: an older one still joins with whatever is plugged in.",
+      "Two ordinary Seven Seas on two drives don't share progress any more, because one can't tell whether the other is yours. Use \"Make a portable copy…\" for the one you take along.",
+      "Watching from your portable copy at home? It knows your Seven Seas there once that one has been opened with the drive plugged in."
+     ]
+    }
+   ]
+  },
   {
    "version": "2.1.2",
    "title": "Watching away",
