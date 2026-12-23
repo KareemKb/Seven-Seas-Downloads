@@ -1,0 +1,427 @@
+{
+ "version": "2.1.1",
+ "title": "Take Seven Seas with you",
+ "date": "2026-12-23",
+ "size": 229523884,
+ "sha256": "e57a437a043a35a7b65dbb776e7cde186dca2c3d73997bcdb7479664df3e90ad",
+ "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/latest/download/Seven-Seas-win-x64.zip",
+ "log": [
+  {
+   "version": "2.1.1",
+   "title": "Take Seven Seas with you",
+   "date": "2026-12-23",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Make a portable copy** (Settings → About & maintenance): puts Seven Seas on a drive you take with you. Plug it into another Windows PC, open Seven Seas on the drive and watch the films on it.",
+      "**It's ready when you leave:** your people, progress, settings and every title's poster and details go along. Missing posters are fetched first; a big download shows its size and asks.",
+      "**Your other drives' titles show there too,** but can't play while those drives aren't plugged in.",
+      "**Your keys and Ships papers stay home.**",
+      "**Already have Seven Seas on that drive?** It can be made portable. Nothing is deleted: what it doesn't need moves to \"Seven Seas backup\"."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "The first time on another PC, Seven Seas asks a few short questions about that computer. A later update takes them away."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "2.1.0",
+   "title": "Safer to share",
+   "date": "2026-12-23",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Film details, artwork and subtitle searches go through Seven Seas' own meeting point.** They need no key of their own any more. Pictures and subtitle files still come straight from where they are kept.",
+      "**Reports name nobody and nothing:** crash reports, Report a problem and the daily summary no longer carry titles, names, folders or addresses. \"See what's sent\" shows you the whole text before it goes.",
+      "**Settings → About & maintenance** says where film details come from (TMDB).",
+      "**Updates are signed with a key of their own.** You'll notice nothing: your copy updates as before."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "Searching OpenSubtitles needs your own OpenSubtitles key. SubDL works without one.",
+      "If film details can't be looked up for a while, Seven Seas tries again later by itself. Everything already in your library stays as it is."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "2.0.0",
+   "title": "Ships",
+   "date": "2026-12-23",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Ships, a new section:** you and a few friends or family share your films and series as one library. Start a ship, or join one with its code. Every shipmate needs Seven Seas 2.0. If you never use Ships, everything works as before.",
+      "**Only people you let in:** the Captain or an officer approves everyone who asks, and four check words show it's really them. The Captain can make officers, take someone off the ship, or hand over the helm. Save the recovery file: it gives you the ship back on a new PC.",
+      "**You choose what each ship sees,** by drive or folder. Nothing is shared until you tick it. Shipmates see titles and posters, never your files, folders or what you watch. Home videos stay private unless you tick them by name.",
+      "**The Hold:** everything your crews share in one place, with who has it. A film several people have shows once and plays from the smoothest copy, your own first. \"Local\" means it's on your own network.",
+      "**Films come straight from a shipmate's PC.** Nothing is copied and no video passes through a server. The Captain sets the ship's quality, and bigger films are made smaller on the way. At home they play in full quality and use no internet. If the connection slows down, the picture steps down instead of stopping; if a PC goes off, the film goes on from someone else's copy.",
+      "**Watch parties:** press \"Watch together\" on a title, wait for your crew and start the film. Play, pause, jumps and the next episode go for everyone, and each person streams their own best copy. You see who's in before you join.",
+      "**Ratings and \"Watch this\":** give a title stars or tell your crew to watch it. Nothing is shared until you press Share, and you can take it back.",
+      "**Your limits:** how much you send a day and at which hours. Sharing pauses while you play a game, and your own films come first. If you like, Seven Seas keeps sharing quietly by the clock after you close it.",
+      "**Private:** names, titles and lists are locked before they leave your PC, so the meeting point can't read them."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "The first time you start or join a ship, Windows may ask whether Seven Seas may be reached. Allow it on private networks.",
+      "Between two homes, both PCs need Windows 11, and some internet connections can't link. Seven Seas then says so. It has been tested with pretend homes only, not between two real ones yet."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.21",
+   "title": "The picture comes back after a long pause",
+   "date": "2026-12-22",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**A safety net while you watch:** if the sound keeps going but no new picture shows for about 2 seconds, Seven Seas quietly opens the film again at the same spot (\"Bringing the picture back…\"). If it sticks again right away, it tries once more, then switches to another kind of decoding for the rest of that film. Your next film starts with your usual decoding.",
+      "Both this and the fix below are written in the app's log and in the daily summary's quiet problems, so they can be looked at later."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "**After a long pause, the picture could stay frozen while the sound went on.** The likely cause: while a film is paused, Windows may turn your screen off, and when it comes back the player can lose its link to the graphics card without noticing. Now, if the screen went to sleep, the PC slept or Windows was locked during the pause, pressing Play opens the film again at the same spot, with your sound track, subtitles, volume and speed as they were. It takes about a second.",
+      "Nothing in Windows is changed: your screen's sleep timer stays as you set it."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.20",
+   "title": "Crash reports say what failed",
+   "date": "2026-12-22",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**When Seven Seas closes by itself, the crash report now says which part failed.** At the next start, Seven Seas reads Windows' own record of the crash and names the part in plain words, for example \"crashed in libavcodec_plugin.dll (0xc0000005)\", the video player's decoder. If Seven Seas froze and was closed, it says that. If Windows has no record, it says it may have been ended from Task Manager.",
+      "**The report also says what was playing:** the title, how far in it was, the file's video and sound, and which decoding was used. If the same file crashed before, it says when.",
+      "Reading that record needs no administrator rights and changes nothing in Windows. The daily summary gets a short line too (which part, never titles)."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.19",
+   "title": "Faster intros and credits",
+   "date": "2026-12-20",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**The show you're watching gets Skip intro and Skip credits first.** When you open a season on its page, or play one of its episodes, Seven Seas looks for that season's intros and credits right away (as soon as no video is playing), before anything else in your library.",
+      "**The rest of your library waits until your PC is idle:** about 2 minutes with no keyboard, mouse or controller, and no full-screen game in front. It stops again as soon as you come back. Pause all in the Activity panel and the switch in Settings → Library work as before, and nothing already found is done again."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "**Finding intros was slow on films with big sound tracks** (TrueHD, DTS-HD, 7.1). Seven Seas now listens to the lightest sound track of each episode, like a stereo track in the same language, and reads a DTS track without its lossless part. The whole season is heard the same way, so the episodes still match."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.18",
+   "title": "Minimize and window mode",
+   "date": "2026-12-20",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Use Seven Seas in a window, like any app:** press F11 or Esc (or ▢ at the top right) to leave full screen. The window has Windows' own title bar, coloured like Seven Seas' header, with minimize, maximize and close. You can resize it, drag it to another screen and snap it (Win+arrows, Snap layouts).",
+      "**A Full screen button** (four corners, next to your menu) takes a window back to full screen. F11 works anywhere, in the player too.",
+      "**Seven Seas remembers its window** on each computer: size, place, screen and whether it was maximized. If that screen isn't there any more, the window opens on one that is.",
+      "**Settings → General → \"Open in\":** As I left it (the default), Full screen or Window. On a TV it always opens full screen.",
+      "**Small windows work:** in a narrow window the section tabs fold into one menu, and the player's bar hides Save a still, speed and −10 s / +10 s (they stay in the right-click menu and on their keys).",
+      "**Minimized:** a playing film keeps playing (unless \"Pause when minimized\" is on in Settings → Player); the Home preview clip and a trailer pause, and come back when you open the window again."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "In a side-scrolling row, hovering a poster showed the dark Play / Mark watched layer as a smaller box with a frame around it (easy to see on white posters). The layer now grows with the poster."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.17",
+   "title": "Player settings like VLC's",
+   "date": "2026-12-20",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Settings → Player is now laid out like VLC's Preferences** (Advanced mode), in tabs: Interface, Audio, Video, Subtitles / OSD, Input / Codecs, Hotkeys and Advanced, with VLC's names and VLC's defaults.",
+      "**Interface:** continue playback (Always, Ask or Never), pause when minimized, controls in full screen on or off, how long the title shows at the start.",
+      "**Audio:** turn sound off, pick the output device, a fixed start volume, normalize volume, stereo mode, replay gain, time-stretching and HDMI / S/PDIF passthrough.",
+      "**Video:** output, deinterlacing, aspect ratio, HDR output, and where snapshots go (folder, name prefix, PNG or JPG).",
+      "**Subtitles / OSD:** on-screen messages on or off, subtitle encoding (Arabic and others), find subtitle files by themselves, font, VLC's font sizes, shadow.",
+      "**Input / Codecs:** hardware decoding, fast seek, skip the H.264 deblocking filter, caching (Lowest to Higher, or your own time).",
+      "**Hotkeys:** every player key in a list; click Change and press the new key. If it's taken you're asked first. \"Reset to VLC defaults\" puts them all back. The mouse wheel (up / down and sideways) works like VLC's settings.",
+      "**Advanced:** add any other VLC option, one a line. Each is checked by the player before it's kept; anything that would break Seven Seas is left out with the reason.",
+      "**Import from VLC:** Seven Seas can copy the settings you changed in VLC itself (it asks once, and the button stays in Settings → Player). It shows what changed, what was already the same, and what Seven Seas doesn't have. VLC isn't changed."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "The Subtitles section named old keys; it now says V, G and H, like the player.",
+      "If an added option ever stops the player starting, it starts without it and tells you."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.16",
+   "title": "Smaller updates",
+   "date": "2026-12-20",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Updates are much smaller now:** usually 1 to 3 MB instead of about 64 MB. Seven Seas is now a folder of separate files instead of one packed SevenSeas.exe, so an update downloads only the parts that changed. The player, ffmpeg and the subtitle tools are only downloaded again when they get a new version.",
+      "**Seven Seas opens a little faster:** it no longer unpacks itself every time it starts."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "**This one update is still big (about 60 MB, best before noon),** because it switches to the new layout. After it, updates are small. Your settings, people and progress aren't touched."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.15",
+   "title": "Artwork picked for you, Kodi's way",
+   "date": "2026-12-20",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Seven Seas now picks every poster, backdrop and title logo itself,** the way Kodi does: fanart.tv's most liked English poster first, then TMDB's top-voted one.",
+      "**A quality check on every picture:** a poster that's too small, or blurry and grainy next to the studio's own, is skipped for the next one. Pictures are kept at full size, exactly as downloaded.",
+      "**Your whole library gets the new pick overnight,** a title at a time, only from midnight to noon (the free internet hours). Old pictures stay until the new ones arrive."
+     ]
+    },
+    {
+     "name": "What's changed",
+     "items": [
+      "**Choose artwork is gone** from the poster menu and the title page, and pictures you chose before are replaced by the automatic pick."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.14",
+   "title": "Side-scrolling rows",
+   "date": "2026-12-20",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Bigger posters in rows that scroll sideways,** like streaming services. How many fit depends on your screen and window, with part of the next one showing. Arrows at the sides on hover, Shift+wheel or a touchpad swipe move along; the arrow keys and the controller too.",
+      "**Movies, Series and Documentaries are now rows made from what's on your drives:** a director or actor you have several films of, franchises, studios, themes, countries and languages, short films and epics, 4K & HDR, award winners, top rated, anime, miniseries, docuseries… plus Recently added and Not watched yet. The mix changes each time Seven Seas opens.",
+      "**\"See all\"** on any row opens it as a grid with bigger posters. Filters and sort still work and show the same bigger grid.",
+      "**Remove from Continue watching** in the card's menu (right-click or the controller's Menu button), with Undo. It stays not watched and plays from the beginning next time. A series also leaves Next episode up until you play one of its episodes again.",
+      "Themes and studios for titles you already have arrive overnight, in the free hours."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.13",
+   "title": "Right-click menu in the player",
+   "date": "2026-12-19",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Right-click the video** for VLC's menu: Audio, Video, Subtitle, Playback and Tools, then Seven Seas' own (Chapters, Skip intro). Shift+F10 or the menu key opens it too.",
+      "**Audio:** pick the track, the sound device and the stereo mode (stereo, reverse, left, right, Dolby surround).",
+      "**Video:** video track, aspect ratio, crop, zoom and deinterlace from a list, plus full screen and snapshot.",
+      "**Subtitle:** pick the track or turn it off, **add a subtitle file** from your PC, move them earlier or later, bigger or smaller.",
+      "**Playback:** every speed from 0.25× to 4×, jump, next frame, chapters, bookmarks, loop, and an **A→B loop**: set A, set B, and that stretch plays again and again.",
+      "**Tools:** VLC's **equalizer presets**, **picture adjust** (brightness, contrast, saturation, gamma, hue) and **Media information** (Ctrl+I): codecs, size, frame rate, sound channels, dropped frames and bitrate.",
+      "**A speed button on the player's bar** shows the speed now (1×, 1.25×…). Click it for the list."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.12",
+   "title": "A bigger Home banner",
+   "date": "2026-12-19",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**The banner on Home is now a big rounded card**, filling most of the screen under the header, with the clip covering all of it. The title's logo, one line (type · genre · year · length) and Play / More info sit at the bottom left.",
+      "**The sound button sits top right of the banner.** When the clip ends, the picture fades back and the button becomes **Replay**.",
+      "**The clip plays again every time you come back to Home**: from a title page, Settings or Search, after the player closes, or when the window comes back from minimized.",
+      "**Sharper, longer clips:** 30 seconds instead of 24, made for big screens. New ones are made the usual way; the ones you have stay until they're replaced.",
+      "The header is a flat dark bar, and the section you're on (Home, Movies, Series…) is a filled pill."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.11",
+   "title": "A clearer header",
+   "date": "2026-12-19",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**The row of icons at the top right is gone.** In its place: a search box that says \"Search titles, people\", and your name with your picture.",
+      "**Click your name** for one menu with everything, in words: switch who's watching, Captain's log, Library health (with how many things to check), the phone remote, Settings, keyboard shortcuts, Report a problem, and Quit. Arrows and Enter (or the controller) work in it, Esc closes it.",
+      "A small dot on your picture means Library health found something new. It goes once you've opened the menu.",
+      "In full screen, Windows' own **— ▢ ✕** sit in the top-right corner: minimize, leave full screen, and quit (it still asks first). In a window, Windows' title bar has them.",
+      "Typing anywhere and the / key still jump straight to search."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.10",
+   "title": "Put Seven Seas on another drive",
+   "date": "2026-12-19",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Settings → About & maintenance → Put Seven Seas on another drive.** Pick a plugged-in drive and Seven Seas makes a copy of itself there, with your settings, people, progress and artwork. The copy opens straight to Home on that drive. This one stays exactly as it is.",
+      "It shows the size first and won't start on a drive without room. You see the progress, and Cancel leaves nothing half-copied on the drive. It waits while a video plays.",
+      "**A Seven Seas already on that drive is never overwritten.** You can bring it up to this version (its own data untouched), or give it this one's data: that asks twice, and its old data is moved to \"Seven Seas backup\" on that drive, never deleted.",
+      "In Advanced, \"Choose a folder…\" puts the copy in a folder of your choice."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.9",
+   "title": "Setup finds your Seven Seas",
+   "date": "2026-12-19",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**A copy of Seven Seas moved or copied to another drive opens as itself**, with your people, progress and settings, straight to Home. No setup screen.",
+      "**\"I'm already set up\" looks further:** it finds Seven Seas at the top of a drive, in Media, and one folder deeper (like an unzipped download), on every drive, this one included.",
+      "**\"Choose the folder myself…\"** on that screen: pick the Seven Seas folder (or its data folder) wherever it is. \"Look again\" and Back are always there."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "\"I'm already set up\" no longer keeps saying nothing was found when your Seven Seas sits one folder deeper."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.8",
+   "title": "Next episode when the credits start",
+   "date": "2026-12-19",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**The Up next card now shows as soon as an episode's end credits start**, not in the last seconds of the file. If nothing stops it, the next episode starts 30 seconds later, like Netflix.",
+      "**Stop here** (or Esc, Backspace, or B on the controller) keeps the credits playing to the end. Pausing pauses the countdown, and going back before the credits hides the card until they start again.",
+      "Settings → Player → **Up next countdown** sets how long it waits (10 to 60 seconds). With \"Play the next episode by itself\" off, the card waits for you to press Play now.",
+      "Episodes get one offer at the credits: the separate \"Next episode\" button is gone. Films keep \"Skip credits\"."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "The phone remote shows the same countdown as the screen."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.7",
+   "title": "Streaming is coming later",
+   "date": "2026-12-19",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Streaming between devices is on hold until the Seven Seas app for phones and TVs is ready.** Settings → Advanced → Streaming server now says \"Coming soon\". Everything you watch on this PC works as before.",
+      "The setup and the tour no longer ask about streaming."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "If the streaming server was on, Seven Seas takes itself off Windows' startup list and no longer waits in the tray: closing the window really closes it. Your pairings and your choice are kept for when streaming comes back."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.6",
+   "title": "Only one Seven Seas at a time",
+   "date": "2026-12-19",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Opening Seven Seas again brings back the one that's already open.** Click its icon while it's minimized, hiding in the tray (streaming server on) or behind other windows, and that same window comes to the front, in the size it was left in. No second copy starts.",
+      "An update waits its turn: if you open Seven Seas while it is being updated, nothing half-updated starts."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "With the streaming server on, opening Seven Seas again used to start another copy each time (five ran at once on one PC), and each new one sent a wrong \"didn't close properly\" report. That can't happen now.",
+      "Your controller works as before, and Seven Seas still opens again by itself after an update."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "1.1.5",
+   "title": "Updates inside Seven Seas",
+   "date": "2026-12-19",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Updates come to you:** when a new version is out, Seven Seas says so when it opens, with what's new and what's fixed. Press **Update now** and it downloads only what changed, closes, and opens again as the new version. **Skip this version** stops the notice until a newer one comes.",
+      "**Check for updates** in Settings → About & maintenance, and a switch to stop looking when Seven Seas opens. Never in Offline mode.",
+      "Your settings, progress, people and artwork stay exactly where they are: an update only changes Seven Seas' own files, on the same drive.",
+      "Seven Seas on another plugged-in drive that's older can be brought up to this one from Settings → About & maintenance (Advanced).",
+      "Also in this version (since 1.0): Seven Seas finds your films by itself on every drive, with the setup in a few steps; **Try it as new** and **Reset Seven Seas**; the player now works like VLC (its keys, mouse wheel volume, double-click full screen, volume up to 125 %), and smooth playback is watched over while a film plays."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "Films that VLC plays smoothly no longer stutter in Seven Seas (nothing else reads the drive while a film plays).",
+      "If the page inside Seven Seas stops, it starts again by itself where you were."
+     ]
+    }
+   ]
+  }
+ ]
+}
