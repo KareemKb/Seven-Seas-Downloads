@@ -1,11 +1,66 @@
 {
- "version": "2.1.4",
- "title": "Only your own",
+ "version": "2.1.6",
+ "title": "Watch from home",
  "date": "2026-12-23",
- "size": 229544700,
- "sha256": "b56c89ce7905ba3c3d1fa6f183d0f61476185b095fc00406c209697d86118b19",
+ "size": 229585998,
+ "sha256": "2234ec200d69fba932a4772a7a8635b4e813d5d3de495cb35b934d7cf7d3fe8f",
  "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/latest/download/Seven-Seas-win-x64.zip",
  "log": [
+  {
+   "version": "2.1.6",
+   "title": "Watch from home",
+   "date": "2026-12-23",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Away, you can watch what's on your PC at home.** Your portable copy comes aboard your own ship by itself. Open a greyed-out title and press \"Watch from home\", or look in Ships → The Hold.",
+      "**Nothing to type.** Plug the drive in at home once, with Seven Seas open, and it gets a pass for 30 days. Each time it's home it gets a fresh one. Settings → Drives says \"can watch from here through your ship\".",
+      "**Straight from home to you.** The film goes from one PC to the other, never through a server. If the two connections can't reach each other, Ships says so.",
+      "**Only a passenger.** The portable copy shares nothing, nobody can connect to it, and it asks nothing of the network it's on."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "A portable copy nobody had watched anything on yet wasn't noticed at home. Now it is.",
+      "Leaving a ship could leave its folder on your PC until the next start, if Windows had a file busy just then."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "Before a trip: start a ship at home (Ships), choose the drives it shares, and leave that PC on with Seven Seas open or in the tray.",
+      "It works with the ship you're Captain of. Your limits and hours at home count, and your crew sees you as \"(away)\".",
+      "Both PCs need Windows 11 to reach each other over the internet.",
+      "Lost the drive? Settings → Drives → \"Forget…\" ends its pass and takes it off your ship."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "2.1.5",
+   "title": "Forget a portable copy",
+   "date": "2026-12-23",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Lost a drive, or gave it away?** Settings → Drives lists your portable copies: which drive each is on, when it was made and when it was last home. \"Forget…\" stops sharing people, progress and lists with it, also when it's plugged in here again.",
+      "**A friend's drive is only a visitor.** Plug a drive with somebody else's portable copy into your PC: its films show with their posters and play. Unplug it and Seven Seas forgets them: no titles, posters or details stay. The same on a friend's PC with your drive."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "Forgetting deletes nothing on the drive. To use that copy again, make it ready to travel again.",
+      "What you watched from a visitor's drive stays in your own progress and Captain's log.",
+      "Nothing is looked up for a visitor's films, and they are never shared with a ship.",
+      "Your friend's Seven Seas needs this update too. What an older one kept of your drive goes the next time the drive is plugged in there."
+     ]
+    }
+   ]
+  },
   {
    "version": "2.1.4",
    "title": "Only your own",
