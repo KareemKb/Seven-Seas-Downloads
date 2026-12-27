@@ -1,11 +1,74 @@
 {
- "version": "2.1.8",
- "title": "The crew's films, in your library",
- "date": "2026-12-26",
- "size": 229647422,
- "sha256": "debfcd6886ff644d31ecd2f8d377fadd4bf2da7124167f0762f2a2698b79f268",
+ "version": "2.2.0",
+ "title": "The voyage: a new setup, and your personal files stay yours",
+ "date": "2026-12-27",
+ "size": 230150144,
+ "sha256": "1b1a9030c4806e2202555f1b0e7722134b8ab858565ba0e1bb18dda60249c10c",
  "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/latest/download/Seven-Seas-win-x64.zip",
  "log": [
+  {
+   "version": "2.2.0",
+   "title": "The voyage: a new setup, and your personal files stay yours",
+   "date": "2026-12-27",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**A new first setup, \"The voyage\".** A bright night at sea, with a little ship that sails further along the chart with every step. It's shorter too: no more naming your PC and drive, and the controller, the phone and the internet share one page with nothing to do on it.",
+      "**\"I have a ship's code.\"** Someone who shares a ship with you gave you a code? Type it on the first page. After a few quick questions you're at the ship's door, already looked up. \"Bring it all over\" is still there for moving from another drive.",
+      "**Scour the seven seas, or pick the folders.** Seven Seas looks on every drive by itself, which works best. You can also pick one or several folders as the only places it looks. Change it any time in Settings → Library → Where Seven Seas looks.",
+      "**Your personal files stay out of it.** The search never goes into Documents, Pictures, Music, cloud folders like OneDrive, or other people's accounts on the PC, and it passes phone and camera videos by. It no longer opens the videos under \"Other videos found\" either.",
+      "**Search the settings.** Settings has a search box: type \"subtitles\" or \"sound\" and it shows everything about it, Advanced and Player settings too.",
+      "**Simple and Advanced stay in sight** while you scroll through Settings.",
+      "**Captains and officers: closing keeps the ship running.** ✕ and Quit only hide Seven Seas. To close it for real, right-click its icon by the clock and choose Quit. For crew, passengers and everyone without a ship it closes as always."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "Films you already have in a personal folder stay in your library. New ones there aren't found by themselves: pick that folder in Settings → Library → Where Seven Seas looks, or keep them somewhere else, such as Videos.",
+      "With folders picked, films anywhere else leave your library until you press \"Look everywhere\". Nothing on your drives changes.",
+      "Offline mode isn't a question in the setup any more. It's in Settings.",
+      "The next fresh download is tidy: only SevenSeas.exe, with everything else in one folder beside it. Your Seven Seas stays as it is."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "2.1.10",
+   "title": "Boxsets, film by film, and ready for phones and TVs",
+   "date": "2026-12-27",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**A boxset is its films now.** A folder with a whole collection in it shows every film by itself, each with its own poster, details and progress. It works with a folder per film inside the set and with all the films side by side. Several versions of one film stay one title, as before.",
+      "**Folders left out.** Settings → Library (Advanced) → Folders left out: pick a folder Seven Seas should never look in, such as your own video work. It leaves your library at once, and nothing in it changes. \"Look in it again\" brings it back. Rows under \"Other videos found\" have the same button.",
+      "**Intros and credits, now.** They still wait until your PC is idle. Can't wait? Press the progress pill, then \"Run now\", and this round goes on while you use the PC. \"Only when idle\" puts the wait back. They still wait while a video plays and when everything is paused.",
+      "**Settings → Phones and TVs.** Link an Android phone with a QR code, or a TV with a 6-digit code. Linked devices are listed there: rename one, or remove it and it's out at once.",
+      "**This is the PC's half.** The Seven Seas app for Android phones and TVs is still being tested and isn't out yet, so for now there's nothing to link."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "A film whose name is spelled a little wrong is found anyway, if the year is right.",
+      "Your own files with names like \"preview\" or \"final render\" are no longer taken for a film of that name. They're under Settings → Library → Other videos found.",
+      "Films that weren't found before are looked up once more after this update. Matches you picked yourself stay.",
+      "Ships: a shipmate whose PC is very busy for a moment is called again, instead of showing as \"can't be reached\".",
+      "Ships: Seven Seas could close by itself when a connection to a shipmate ended while the PC was very busy."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "A film out of a boxset can be copied to another drive if it has its own folder there, but not moved. Films side by side in one folder can't be copied one at a time.",
+      "Until you press \"Link a phone or TV\", nothing on your PC listens for devices. After that it's your home network only, never the internet.",
+      "When you link for the first time, Windows may ask whether Seven Seas may use the network. Allow it, or your phone can't find the PC."
+     ]
+    }
+   ]
+  },
   {
    "version": "2.1.8",
    "title": "The crew's films, in your library",
