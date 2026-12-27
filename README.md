@@ -18,6 +18,6 @@ Seven Seas comes with no films. It plays the files you already have. Each releas
 
 ## Made with
 
-Seven Seas plays with [VLC](https://www.videolan.org/vlc/) and uses [FFmpeg](https://ffmpeg.org/) and [alass](https://github.com/kaegi/alass), each a separate program under its own licence (in its folder inside the zip). Their source code is on their own pages.
+Seven Seas plays with [VLC](https://www.videolan.org/vlc/) and uses [FFmpeg](https://ffmpeg.org/) and [alass](https://github.com/kaegi/alass), each a separate program under its own licence (in its folder inside the zip). Their source code is on their own pages. The Android app plays with [VLC for Android](https://code.videolan.org/videolan/vlc-android) and, away from home, connects with [Kwik](https://github.com/ptrd/kwik) and [Agent15](https://github.com/ptrd/agent15) (LGPL 3).
 
 Film details and pictures come from TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB. More artwork comes from [fanart.tv](https://fanart.tv/).
