@@ -1,11 +1,76 @@
 {
- "version": "2.1.6",
- "title": "Watch from home",
- "date": "2026-12-23",
- "size": 229585998,
- "sha256": "2234ec200d69fba932a4772a7a8635b4e813d5d3de495cb35b934d7cf7d3fe8f",
+ "version": "2.1.8",
+ "title": "The crew's films, in your library",
+ "date": "2026-12-26",
+ "size": 229647422,
+ "sha256": "debfcd6886ff644d31ecd2f8d377fadd4bf2da7124167f0762f2a2698b79f268",
  "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/latest/download/Seven-Seas-win-x64.zip",
  "log": [
+  {
+   "version": "2.1.8",
+   "title": "The crew's films, in your library",
+   "date": "2026-12-26",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**What your crew shares is in your library now,** not only in Ships. Films, series and documentaries show on their own pages, in Search and in a row on Home, \"From your ships\". Each poster says whose it is and which ship it's from. Passengers see them too.",
+      "**Refresh.** Added a film? Your menu (your picture, top right) → Refresh. Home and the Seven Seas logo look for new titles too. Seven Seas stays open and new ones just appear.",
+      "**Pick the quality of a ship's film.** While it plays, press the button that shows it (1080p) or right-click → Quality, from the ship's best down to 480p. On a controller, press the right stick. It goes on where you were.",
+      "**A drive that's unplugged keeps its films on the ship,** greyed out, for the crew and for passengers. Plug it in and they light up again.",
+      "**Up to 20 minutes ahead.** A film from a ship keeps loading while you watch, up to 20 minutes, so a short break in the connection doesn't stop it. The lighter part of the timeline shows how far it has got."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "Let aboard while Seven Seas was closed: the \"you're aboard\" message could be missing when it opened again. And asking to come aboard twice in quick succession could lose the second request."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "A film you have yourself shows once, as your own. Your crew sees titles and posters, never folders, drives or addresses.",
+      "Loading ahead uses internet data, also for parts you don't get to, and counts towards the daily limit of whoever shares it. A lower quality uses much less.",
+      "It takes up to 4 GB on your PC, never more than a quarter of the free space, and is gone when you close the film.",
+      "On the same network films always come in full quality, so there's nothing to pick. Your own films play as before.",
+      "For 480p, the PC that shares needs this update too."
+     ]
+    }
+   ]
+  },
+  {
+   "version": "2.1.7",
+   "title": "Subtitles, found",
+   "date": "2026-12-26",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Find subtitles while you watch.** Press Shift+O, or the Subtitles button → \"Find subtitles online…\". You get a short list, best fit first. Pick one and it shows at once, without starting the film again.",
+      "**Not in time?** \"Next one\" tries the next in the list. \"− 0.5 s\" and \"+ 0.5 s\" move it until it fits. Seven Seas keeps the one you picked for next time, and \"Keep with film\" puts a copy beside the film.",
+      "**With the controller:** View goes through the subtitles, then off, then the list. A picks, Y tries the next one, left and right move the timing.",
+      "**Ready for OpenSubtitles, as VLC uses.** Once it's switched on, Seven Seas asks it as well as SubDL, first for subtitles made for your exact file, then by the film, its original title and its release name."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "A site that didn't answer was shown as \"none online\". Now it says the search didn't get through.",
+      "Making subtitles on your PC is only offered once every site has really been searched, and it says how big the download is and how long a film takes.",
+      "Arabic lines start from the right, with the full stop on the correct side. Old Arabic subtitle files show the right letters."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "OpenSubtitles is being switched on, and you don't need an update for it. Until then Seven Seas asks SubDL only, which has no Arabic ones for some films, such as The Good, the Bad and the Ugly. OpenSubtitles has over 30 for it.",
+      "OpenSubtitles gives a limited number of downloads a day. When they're used up, Seven Seas says so.",
+      "Finding subtitles in the player works for films on this PC, not for ones streamed from another."
+     ]
+    }
+   ]
+  },
   {
    "version": "2.1.6",
    "title": "Watch from home",
