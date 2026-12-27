@@ -1,11 +1,36 @@
 {
- "version": "2.2.0",
- "title": "The voyage: a new setup, and your personal files stay yours",
+ "version": "2.3.0",
+ "title": "Watch away from home, and run your ship from your phone",
  "date": "2026-12-27",
- "size": 230150144,
- "sha256": "1b1a9030c4806e2202555f1b0e7722134b8ab858565ba0e1bb18dda60249c10c",
+ "size": 230218424,
+ "sha256": "b92a883d2753cdc3bb300cc0702ecfcd3b241fb7a31de2cde88c6a3946821b48",
  "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/latest/download/Seven-Seas-win-x64.zip",
  "log": [
+  {
+   "version": "2.3.0",
+   "title": "Watch away from home, and run your ship from your phone",
+   "date": "2026-12-27",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Your library, away from home.** A linked phone or TV finds its way to your PC over the internet, with nothing to set up: Home, films, subtitles and downloads, as at home. Your PC has to be on with Seven Seas open, and it works best with Windows 11. Films go out in up to 1080p and count for your upload limit. Don't want it? Settings → Phones and TVs → \"Away from home\".",
+      "**Your crew's films on your phone and TV.** The Hold, the films your ships share, is in the Android app too: play them or, when the Captain allows it, download them for the road. You can also join a friend's ship right from the phone, even without a PC.",
+      "**Ask your crew for a film.** Ships → Requests: ask for a film or show, and see how many want it, never who. Whoever gets it nods their pirate hat, and you hear when it's in the Hold.",
+      "**A daily data cap, and free hours.** Ships → Your limits: how much Ships may use in the daytime, sent and received together, and a free window, such as midnight to eight, with no limit and films in full resolution.",
+      "**Captains: downloads to phones and TVs.** A switch on your ship decides whether its films may be downloaded. It's off until you turn it on."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "For the phone and TV part you need the newest Android app, 0.2.0. Your older one gets its films at home as before.",
+      "Away from home is new and has hardly been tried between real homes. If something creaks, send a report.",
+      "Nobody sees who watches what. Your crew sees titles and posters, never where a file is."
+     ]
+    }
+   ]
+  },
   {
    "version": "2.2.0",
    "title": "The voyage: a new setup, and your personal files stay yours",
