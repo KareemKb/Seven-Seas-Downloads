@@ -2,9 +2,13 @@
 
 Your films. Your fleet. Sail your own library, and share it with your crew.
 
-Seven Seas is a free film and series library for Windows. This page only has the finished app, no code.
+Seven Seas is a free film and series library for Windows, with an app for Android phones and TVs. This page only has the finished apps, no code. Both are on sea trials: in beta.
 
 **[Download the newest Seven Seas](https://github.com/KareemKb/Seven-Seas-Downloads/releases/latest/download/Seven-Seas-win-x64.zip)** · Windows 10 or 11, 64-bit
+
+**[Seven Seas for Android](https://sevenseas-app.pages.dev/apk)** · phones and TVs, Android 10 or newer · it plays what's on your PC, so it needs Seven Seas 2.1.10 or newer there
+
+## On Windows
 
 1. Unpack the zip anywhere. The drive with your films is a good place.
 2. Open `SevenSeas.exe` in the `Seven Seas` folder.
