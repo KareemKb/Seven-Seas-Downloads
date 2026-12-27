@@ -621,5 +621,13 @@
     }
    ]
   }
- ]
+ ],
+ "android": {
+  "version": "0.1.0",
+  "code": 2,
+  "date": "2026-12-27",
+  "size": 51629974,
+  "sha256": "9a24c6ddf46103aba406e176bd59ffc0570efaf5cd4b559e9ba97b9c05531718",
+  "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/download/android-v0.1.0/Seven-Seas-Android.apk"
+ }
 }
