@@ -6,7 +6,7 @@ Seven Seas is a free film and series library for Windows, with an app for Androi
 
 **[Download the newest Seven Seas](https://github.com/KareemKb/Seven-Seas-Downloads/releases/latest/download/Seven-Seas-win-x64.zip)** · Windows 10 or 11, 64-bit
 
-**[Seven Seas for Android](https://sevenseas-app.pages.dev/apk)** · phones and TVs, Android 10 or newer · it plays what's on your PC, so it needs Seven Seas 2.1.10 or newer there
+**[Seven Seas for Android](https://sevenseas-app.pages.dev/apk)** · phones and TVs, Android 10 or newer · it plays what's on your PC, so it needs Seven Seas 2.3 or newer there · have 0.2.1 or older? It can't update itself: download the app once more and install it over the old one
 
 ## On Windows
 
