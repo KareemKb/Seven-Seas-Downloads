@@ -1,11 +1,40 @@
 {
- "version": "2.3.0",
- "title": "Watch away from home, and run your ship from your phone",
- "date": "2026-12-27",
- "size": 230218424,
- "sha256": "b92a883d2753cdc3bb300cc0702ecfcd3b241fb7a31de2cde88c6a3946821b48",
+ "version": "2.4.0",
+ "title": "Walking the plank, and word when your film is in",
+ "date": "2026-12-28",
+ "size": 230250554,
+ "sha256": "e6934037548d3c53bd098fc1089607558b02dce03eced44719827aec5b94a117",
  "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/latest/download/Seven-Seas-win-x64.zip",
  "log": [
+  {
+   "version": "2.4.0",
+   "title": "Walking the plank, and word when your film is in",
+   "date": "2026-12-28",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Walking the plank.** Need the space? On the page of a title you share, press \"Walk the plank…\" and pick a day. Your whole crew sees when it leaves, so they can watch or save it first. On that day Seven Seas asks you, and deletes nothing without your yes. Then the files go to your Recycle Bin.",
+      "**\"Ready to play\", from Windows.** You asked your crew for a film? Windows tells you as soon as it's in the Hold, also while Seven Seas sits by the clock. It waits while you watch a film or play a game.",
+      "**Captains see who asked.** In Ships → Requests, a ship's Captain now sees the names of those who want a title, also for what's been asked already. Everyone else sees only how many want it, as before."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "Blu-ray subtitles on your phone or TV looked too narrow with some films, such as 12 Angry Men. Your PC now tells the app their real shape. It needs the Android app 0.3.0 too."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "Only you can delete your files. Nothing a shipmate does can delete or schedule anything on your PC.",
+      "The space is free once you empty the Recycle Bin.",
+      "Shipmates see what walks the plank once they have 2.4.0. The phone doesn't show it yet."
+     ]
+    }
+   ]
+  },
   {
    "version": "2.3.0",
    "title": "Watch away from home, and run your ship from your phone",
