@@ -1,11 +1,48 @@
 {
- "version": "2.4.0",
- "title": "Walking the plank, and word when your film is in",
- "date": "2026-12-28",
- "size": 230250554,
- "sha256": "e6934037548d3c53bd098fc1089607558b02dce03eced44719827aec5b94a117",
+ "version": "2.5.0",
+ "title": "Seven Seas on your TV",
+ "date": "2027-01-01",
+ "size": 230261976,
+ "sha256": "85735ab6edc32417e0f0c4e3d38a38af46f8eb567e4af650ee09ae78eba12f67",
  "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/latest/download/Seven-Seas-win-x64.zip",
  "log": [
+  {
+   "version": "2.5.0",
+   "title": "Seven Seas on your TV",
+   "date": "2027-01-01",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**Seven Seas has its own TV app.** It's made for the remote: a big film on top, rows of posters, and Continue watching first. It plays what your ships share, and your own films when you join your own ship. You get it at `sevenseas-app.pages.dev/tv`.",
+      "**Bring a TV aboard without typing much.** The TV shows a code. Point your phone at it, or type it in the phone app under Ships → your ship → \"Send this ship to a TV\". Typing the ship's invite code with the remote works too. In the request you see who sent the TV.",
+      "**A film goes on where you stopped,** from phone to TV and back, for every person who links the two.",
+      "**Films a TV can't play are made fit for it** by the PC that shares them. When only the sound doesn't fit, the picture stays as it is.",
+      "**The phone app has a new look:** the film's own colours behind its page, a flag for every ship, and a start with two choices: my own ship, or join a ship.",
+      "**Subtitles without your PC.** The phone and the TV find them online for a ship's films.",
+      "**Your phone and TV show what walks the plank,** and when it leaves."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "**Quiet voices in films with surround sound.** On headphones or two speakers, voices could be missing in 5.1 and 7.1 films. Seven Seas now mixes them in by itself, and keeps the sound mode you pick for the next film.",
+      "**Film lengths are the file's own.** An extended cut, such as The Two Towers, now says about 4 hours.",
+      "On phones with Android 14 or older, Back closed the whole app.",
+      "On the phone, a list of posters sometimes took no tap after Back, and a 1080p film could be called \"1440p\".",
+      "On the phone, the full stop of an Arabic subtitle stood on the wrong side."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "For the phone and TV parts you need the new Android apps, 0.4.0. The phone app updates itself from 0.3.0.",
+      "The TV app needs Android 10 or newer, and the ship's Captain needs 2.5.0 to see who sent a TV. So far it has only been tried on test TVs, not on a real one. If something creaks, send a report.",
+      "Chosen a sound mode in Settings before? Set it back to Automatic to get the voices."
+     ]
+    }
+   ]
+  },
   {
    "version": "2.4.0",
    "title": "Walking the plank, and word when your film is in",
