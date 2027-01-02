@@ -785,11 +785,11 @@
   "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/download/android-v0.4.0/Seven-Seas-Android.apk"
  },
  "androidTv": {
-  "version": "0.4.0",
-  "code": 6,
-  "date": "2027-01-01",
-  "size": 4276333,
-  "sha256": "fd1de5249f282becdb4238e4c70fe18a1da2909e15a8f5eb1275e9ff5f8adb13",
-  "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/download/android-tv-v0.4.0/Seven-Seas-Android-TV.apk"
+  "version": "0.4.1",
+  "code": 7,
+  "date": "2027-01-02",
+  "size": 4280429,
+  "sha256": "21207d2563ad65707742f6470055ee8d33dab96e2cbbe297de3ab10bd31b11fc",
+  "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/download/android-tv-v0.4.1/Seven-Seas-Android-TV.apk"
  }
 }
