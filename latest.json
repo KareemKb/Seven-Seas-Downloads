@@ -1,11 +1,43 @@
 {
- "version": "2.5.1",
- "title": "Your TV reaches home from another network",
+ "version": "2.5.2",
+ "title": "A new look for your TV",
  "date": "2027-01-02",
- "size": 230262099,
- "sha256": "bfee5737b0ec71ca79ef00031bc79be3e700221973a1485f6ef16341f510475b",
+ "size": 230264461,
+ "sha256": "acda8c2a3c5da8b95bb10ff8a4984fb8be09a6246cf02595f409cfb770b55cc9",
  "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/latest/download/Seven-Seas-win-x64.zip",
  "log": [
+  {
+   "version": "2.5.2",
+   "title": "A new look for your TV",
+   "date": "2027-01-02",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**The TV app looks like a cinema now.** One big picture on top tells about the film you're on, and changes softly as you move along a row. The card you're on glows and the others step back.",
+      "**Films, Series and Documentaries each have their own page.** Award winners come first, then what you've begun, what's new aboard, and a row for each genre. There are a few odd ones too, such as short voyages and films from older seas.",
+      "**A new film page.** It shows the picture quality, the sound, the length and the biggest award the film has won, and how far you are.",
+      "**A slimmer player.** The bar hides by itself, and a paused film says how much is left and when it ends.",
+      "**Your PC now tells your ships a title's genres and its biggest award.** That's where the TV's rows come from. They're the real ones, from TMDB and Wikidata."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "On the TV, cards stopped a little out of place when you moved along a row.",
+      "On the TV, pressing Down quickly in a list of episodes could do nothing."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "The new look is in the TV app 0.4.2. Genres and awards show there once the PC that shares a film has 2.5.2 too.",
+      "On the TV, Search is now the magnifying glass at the top right.",
+      "It was tested on a small test TV, not yet on a real one. If something creaks, send a report."
+     ]
+    }
+   ]
+  },
   {
    "version": "2.5.1",
    "title": "Your TV reaches home from another network",
