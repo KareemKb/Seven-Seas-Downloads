@@ -1,11 +1,42 @@
 {
- "version": "2.5.0",
- "title": "Seven Seas on your TV",
- "date": "2027-01-01",
- "size": 230261976,
- "sha256": "85735ab6edc32417e0f0c4e3d38a38af46f8eb567e4af650ee09ae78eba12f67",
+ "version": "2.5.1",
+ "title": "Your TV reaches home from another network",
+ "date": "2027-01-02",
+ "size": 230262099,
+ "sha256": "bfee5737b0ec71ca79ef00031bc79be3e700221973a1485f6ef16341f510475b",
  "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/latest/download/Seven-Seas-win-x64.zip",
  "log": [
+  {
+   "version": "2.5.1",
+   "title": "Your TV reaches home from another network",
+   "date": "2027-01-02",
+   "groups": [
+    {
+     "name": "What's new",
+     "items": [
+      "**One sea language everywhere.** The PC, the phone, the TV and the website now use the same words: the Captain, shipmates, on deck, ashore, your home port. Joining takes \"the ship's code\", and you wait at the gangway until somebody lets you aboard.",
+      "**No names where they don't belong.** The apps no longer show a PC's name, its address or the folder a film lies in. A film comes \"from the Captain\" or \"from a shipmate\". You still see your crew's names in the crew list, in requests, in ratings and at a watch party.",
+      "**Your drives' names stay with you.** You see them where you pick or manage drives. Elsewhere a film is \"in another hold\"."
+     ]
+    },
+    {
+     "name": "What's fixed",
+     "items": [
+      "**The TV and the phone couldn't always reach your PC from another network,** and said it can't be reached. With some internet providers it came down to luck. Now they wait for each other in the right order, and try once more by themselves.",
+      "**After a minute without a film the link was gone,** and the next film needed a new one. It now stays open for 10 minutes.",
+      "**A good link could be dropped in the middle of a film,** mostly after a few jumps."
+     ]
+    },
+    {
+     "name": "Good to know",
+     "items": [
+      "The fix has two halves: this update on the PC, and the new Android apps, 0.4.1, on the phone and the TV. You need both.",
+      "It was tested with pretend routers that behave like such a provider, not yet between two real homes. If your TV still can't reach home, send a report.",
+      "A phone you link from now on shows up on your PC under its model name, not the name from its settings."
+     ]
+    }
+   ]
+  },
   {
    "version": "2.5.0",
    "title": "Seven Seas on your TV",
