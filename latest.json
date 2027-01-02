@@ -777,12 +777,12 @@
   }
  ],
  "android": {
-  "version": "0.4.0",
-  "code": 6,
-  "date": "2027-01-01",
-  "size": 53186834,
-  "sha256": "a4e4d1e1226c4ffbecea27afdcab156aea6059d692ad266459455cd91af32f62",
-  "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/download/android-v0.4.0/Seven-Seas-Android.apk"
+  "version": "0.4.1",
+  "code": 7,
+  "date": "2027-01-02",
+  "size": 53190930,
+  "sha256": "b050ffd3a2d13d77581ee5c070740fc6a4e3461a5cca99988df933fd3f08eddc",
+  "url": "https://github.com/KareemKb/Seven-Seas-Downloads/releases/download/android-v0.4.1/Seven-Seas-Android.apk"
  },
  "androidTv": {
   "version": "0.4.1",
